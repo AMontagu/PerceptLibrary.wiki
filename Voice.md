@@ -23,20 +23,55 @@ Constructor that allow you to use your own hmm and language model for vocal reco
 
 * **void recognizeFromMicrophone();**
 
+The sample function of pocketSphinx renamed. Wait until you talk begin to recording until you stop and print what he recognized of what you said.
 
+* **const char* recognizeFromMicrophoneWhileTime(int timeToWait);**
 
-* **const char * recognizeFromMicrophoneWhileTime(int timeToWait);**
+An upgraded function who do the same that recognizeFromMicrophone but with a timeout and only for one command and not in an infinity loop. Return the world recognized.
 
+* **const char* recognizeFromFile(char *fname);**
 
-
-* **const char * recognizeFromFile(char *fname);**
-
-
+Recognize world in a .wav file. Be careful to recording a file with the good settings, especially the samperate.
 
 
 
 ## Sample
 
 
+    #include "Voice.h"
+
+	/*###############################################################################################################################
+	#																																#
+	#												Sample for voice recognition													#
+	#																																#
+	#################################################################################################################################*/
+
+
+	int main(int argc, const char** argv)
+	{
+		std::string again = "a";
+		Voice myVoice;
+		std::string retour(myVoice.recognizeFromFile("../../../data/sound44100Hz/direction.wav"));
+		std::cout << "finit direction : " << retour << std::endl;
+		std::string retour2(myVoice.recognizeFromFile("../../../data/sound44100Hz/recoSourires.wav"));
+		std::cout << "finit recoSmile : " << retour2 << std::endl;
+		std::string retour3(myVoice.recognizeFromFile("../../../data/sound44100Hz/recoYeux.wav"));
+		std::cout << "finit reco eyes : " << retour3 << std::endl;
+		std::string retour4(myVoice.recognizeFromFile("../../../data/sound44100Hz/recoFacial.wav"));
+		std::cout << "finit reco facial : " << retour4 << std::endl;
+		std::string retour5(myVoice.recognizeFromFile("../../../data/sound44100Hz/stop.wav"));
+		std::cout << "finit reco stop : " << retour5 << std::endl;
+		getchar();
+
+		//myVoice.recognizeFromMicrophone();
+
+		while (again == "a")
+		{
+			std::string retour(myVoice.recognizeFromMicrophoneWhileTime(10));
+			std::cout << retour << std::endl;
+			std::cin >> again;
+		}
+		return 0;
+	}
 
 ## How to personnalize
