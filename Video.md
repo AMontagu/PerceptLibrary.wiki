@@ -206,17 +206,14 @@ For more informations : http://stackoverflow.com/questions/20801015/recommended-
 You can also, for raise the accuracy, only add detected object in a logical area. For exemple for smile I print them only if they are below the half of the face.
 the code for find it quickly : 
 
-	for (std::vector<cv::Rect>::iterator r = averageEyesRectTemp.begin(); r != averageEyesRectTemp.end(); r++, eyeNumberTemp++)
+	for (std::vector<cv::Rect>::iterator r = averageSmilesRectTemp.begin(); r != averageSmilesRectTemp.end(); r++, smileNumberTemp++)
 	{
-		//cout << "find a eye !" << endl;
-		// if the detected objet is under the half of the face
-		if (r->y < img.size().height / 2)
+		if (r->y > img.size().height / 2 && r->x + r->width / 2 > img.size().width / 2 - 25 && r->x + r->width / 2 < img.size().width / 2 + 25 && _averageSmilesRect.empty())
 		{
 			r->x += width;
 			r->y += height;
-			_averageEyesRect.push_back(*r);
+			_averageSmilesRect.push_back(*r);
 		}
 	}
-
 
 
