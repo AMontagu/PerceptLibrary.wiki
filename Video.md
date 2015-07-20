@@ -185,3 +185,38 @@ This is the basic sample for Video class. Uncomment line for the experiment "bon
 	}
 
 ## How To Personnalize
+
+In Video::start() functions you can change the color of the drawing :
+draw(*r, frame, CV_RGB(0, 255, 255)); 
+
+Change 0, 255, 255 with the color of your choice.
+
+------------------------------------------------------------------------------------------------------------
+
+For each detect function there is a function that is called detectMultiScale().
+This is the function who returns the rect where the detected object is.
+For example :
+_faceCascade.detectMultiScale(smallImg, _averageFacesRect, 1.1, 3, 1, cv::Size(30, 30), cv::Size(400, 400));
+
+The parameters of this function are very important and if you have a problem with the precision of the detection is here that you need to manage.
+For more informations : http://stackoverflow.com/questions/20801015/recommended-values-for-opencv-detectmultiscale-parameters
+
+------------------------------------------------------------------------------------------------------------
+
+You can also, for raise the accuracy, only add detected object in a logical area. For exemple for smile I print them only if they are below the half of the face.
+the code for find it quickly : 
+
+	for (std::vector<cv::Rect>::iterator r = averageEyesRectTemp.begin(); r != averageEyesRectTemp.end(); r++, eyeNumberTemp++)
+	{
+		//cout << "find a eye !" << endl;
+		// if the detected objet is under the half of the face
+		if (r->y < img.size().height / 2)
+		{
+			r->x += width;
+			r->y += height;
+			_averageEyesRect.push_back(*r);
+		}
+	}
+
+
+
