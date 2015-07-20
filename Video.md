@@ -16,6 +16,10 @@ Initialize a new instance of Video with any camera found.
 Initialize a new instance of Video with the number of the device what we would use.
 
 ## Public Methods
+* **int start();**
+
+Start to get frame from the camera and print them in a windows. If some detection is activated start() will print the circle or the rectangle around the detected object. It need to be launched in threads.
+
 * **void startAllDetect();**
 
 Start the detection of faces, eyes and smiles in the video stream. start() function need to be in execution.
@@ -55,10 +59,6 @@ Start the detection of custom object in the video stream. start() function need 
 * **void stopCustomDetect();**
 
 Stop the custom object detection running in the video stream.
-
-* **int start();**
-
-Start to get frame from the camera and print them in a windows. If some detection is activated start() will print the circle or the rectangle around the detected object.
 
 * **int faceDetect(cv::Mat& img);**
 
