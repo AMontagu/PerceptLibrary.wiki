@@ -75,3 +75,24 @@ Recognize world in a .wav file. Be careful to recording a file with the good set
 	}
 
 ## How to personnalize
+
+First you need to test pocket sphynx with your recorder. Call a the constructor with -rawlogdir options or uncomment the options in the default constructor. 
+
+------------------------------------------------------------------------------------------------------------
+
+Then you need to use your own language model for add your own command.
+For create a new language model please go to : http://cmusphinx.sourceforge.net/wiki/tutoriallm
+
+You need to create your own dictionnary or to use an existent. For informations more the dictionnary is accurate less the false positives appears but you recognize your worl less often.
+
+Personnaly I used the french dictionnary used by the community for find only the world I needed and I extract them with the nearest vocel neighbors for create mine.
+
+--------------------------------------------------------------------------------------------------
+
+You can also adapting the default accousting model to your voice following these instructions : 
+http://cmusphinx.sourceforge.net/wiki/tutorialadapt.
+
+
+------------------------------------------------------------------------------------------------------------
+
+Add a function that retrieves the result of the function that recognize the voice for parsing every world and see if it's logic or not and adjust the data recognized according.
