@@ -302,8 +302,11 @@ You can change createEigenFaceRecognizer() with createFisherFaceRecognizer() or 
 This change will be change the algorithm behind the face recognition and maybe one will correspond better at your need. For more information please see : http://docs.opencv.org/modules/contrib/doc/facerec/facerec_tutorial.html
 
 If you want to use createFisherFaceRecognizer() you will have an error on the training function because of the presence to the same label for several image. For fix it just give only one label per image. (go to Recognizer::askForAddImageToCurrentTrainingAndSave and modify all the 
+    
     addFrameToCurrentTrainingAndSave(noRecognizedFace, label[0], answer, fileName, folderName);
+
 by
+    
     addFrameToCurrentTrainingAndSave(noRecognizedFace, getLabelFrameSize() + 1, answer, fileName, folderName);
 
 Make sur that in the Csv file you read (if you read one) there is not 2 time the same label.
