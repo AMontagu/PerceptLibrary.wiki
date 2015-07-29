@@ -111,6 +111,14 @@ Return 1 if the face is on the right side of the windows, 2 if it is on the left
 
 Get the value returned by faceTracking.
 
+* **void setImgToPrint(cv::Mat img);**
+
+Set an image in _imgToPrint variable for display her in the video threads. Allow the user to see which face is detected to know if the recognition is good and if he need to add the image to the database.
+
+* **cv::Mat getImgToPrint();**
+
+Get the image display in parallele of the video stream.
+
 
 ## Samples
 
@@ -215,5 +223,4 @@ the code for find it quickly :
 			_averageSmilesRect.push_back(*r);
 		}
 	}
-
 
