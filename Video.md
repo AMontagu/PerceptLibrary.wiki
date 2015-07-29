@@ -1,6 +1,10 @@
 # Video
 
-[Class Overview](#class-overview)
+* [Class Overview](#class-overview)
+* [Public Constructors](#public-constructors)
+* [Public Methods](#public-methods)
+* [Samples](#samples)
+* [How To Personnalize](#how-to-personnalize)
 
 ## Class Overview
 
