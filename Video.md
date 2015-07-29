@@ -3,7 +3,7 @@
 * [Class Overview](#class-overview)
 * [Public Constructors](#public-constructors)
 * [Public Methods](#public-methods)
-* [Samples](#samples)
+* [Sample](#sample)
 * [How To Personnalize](#how-to-personnalize)
 
 ## Class Overview
@@ -126,7 +126,7 @@ Set an image in _imgToPrint variable for display her in the video threads. Allow
 Get the image display in parallele of the video stream.
 
 
-## Samples
+## Sample
 
 This is the basic sample for Video class. Uncomment line for the experiment "bonus" functions :
 
