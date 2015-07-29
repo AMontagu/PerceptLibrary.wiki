@@ -1,5 +1,11 @@
 # Recognizer
 
+* [Class Overview](#class-overview)
+* [Public Constructors](#public-constructors)
+* [Public Methods](#public-methods)
+* [Sample](#sample)
+* [How To Personnalize](#how-to-personnalize)
+
 ## Class Overview
 
 Recognizer class allow the developpeur to recognize a face of someone who already have enregistred is face in a folder in a picture or a video. With the class you can also add image to the current recognizer environment and save the image for recognize the people next time. All the face image stored is associated with a label (int) and a name (string).
@@ -64,7 +70,7 @@ Rezize and change the color of a frame if needed for use regularized variables f
 * **void createDirectory(std::string folderName);**
 
 
-## Samples
+## Sample
 
 
 
