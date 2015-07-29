@@ -1,5 +1,11 @@
 # Voice
 
+* [Class Overview](#class-overview)
+* [Public Constructors](#public-constructors)
+* [Public Methods](#public-methods)
+* [Samples](#samples)
+* [How To Personnalize](#how-to-personnalize)
+
 ## Class Overview
 
 The Voice class is a class based on pocketSphinx library for some vocal recognition. This allow you to use you voice for execute some software action.
