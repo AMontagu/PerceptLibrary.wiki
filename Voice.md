@@ -3,7 +3,7 @@
 * [Class Overview](#class-overview)
 * [Public Constructors](#public-constructors)
 * [Public Methods](#public-methods)
-* [Samples](#samples)
+* [Samples](#sample)
 * [How To Personnalize](#how-to-personnalize)
 
 ## Class Overview
