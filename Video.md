@@ -1,5 +1,7 @@
 # Video
 
+[Class Overview](#class-overview)
+
 ## Class Overview
 
 Video class allow the developpeur to launch a windows which stream a video flux. It can also on this stream detect the visage, smile and eyes. Some bonus functions exist likes a face tracker for know which side of the windows the bigger face is detected or an other who return sentences who saids if the face detected are smiling.
