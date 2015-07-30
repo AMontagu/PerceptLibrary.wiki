@@ -279,7 +279,7 @@ You need to create your own database of face that you want to recognize. For tha
 				{
 					myVideo.setImgToPrint(*face); // display in an another windows in the video thread the region of interest corresponding to the face detected
 
-					myRecognizer.askForAddImageToCurrentTrainingAndSave(*face, "customDatabase");
+					myRecognizer.askForAddImageToCurrentTrainingAndSave(*face, "customDatabase/");
 
 					myVideo.setImgToPrint(imgNull);
 				}
