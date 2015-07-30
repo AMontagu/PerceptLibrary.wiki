@@ -23,7 +23,12 @@ The next and final step is to configure your visual project.
 Open the robotLab project and add your path to opencv and pocketSphinx : 
 
 In C/C++ -> general -> Other include repertories -> 
-<pocketsphinx_dir>\include;
-<sphinxbase_dir>\include\win32;
-<sphinxbase_dir>\include;
-<opencv_dir>\build\include
+
+< pocketsphinx_dir >\include;
+
+< sphinxbase_dir >\include\win32;
+
+< sphinxbase_dir >\include;
+
+< opencv_dir >\build\include;
+
