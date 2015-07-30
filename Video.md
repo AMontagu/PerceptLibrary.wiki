@@ -200,6 +200,14 @@ This is the basic sample for Video class. Uncomment line for the experiment "bon
 
 ## How To Personnalize
 
+You can change the draw refresh frequency. Thus change will affect the user perception. If you raise it the user will think that the program is slow but more specific. If you decreases it the drawing will change quickly so they are more chance that some error come but the drawing will follow the detected object very quickly.
+
+For change this settings is here : if ((double)cvGetTickCount() - time > 400000) 
+
+400000 = 400ms = 0,4s is for me the best choice and the correct values are for me 0,2s to 0,6s
+
+----------------------------------------------------------------------------------------------------------
+
 In Video::start() functions you can change the color of the drawing :
 draw(*r, frame, CV_RGB(0, 255, 255)); 
 
@@ -229,4 +237,3 @@ the code for find it quickly :
 			_averageSmilesRect.push_back(*r);
 		}
 	}
-
