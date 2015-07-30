@@ -116,7 +116,41 @@ This is the name of the sample and I will use this name for describe them.
 
 **Sample for video detection :**
 
-This sample will 
+This sample will show you the possibility of detecting something in a frame of one video stream. For the example and the usage I have already prepared 3 detections : faces, smiles and eyes. You can launch them in te same time or only few of them (for smiles and eyes detection you need to have face detection on).
+
+For use the custom detection you have to create your haar_cascade xml (http://note.sonots.com/SciSoftware/haartraining.html and http://docs.opencv.org/modules/objdetect/doc/cascade_classification.html) and load it in a cv::CascadeClassifier variable that you will send in parameter wend you will start custom object detection.
+
+Finally you can uncomment some features for print in the console the number of face detected or where the bigger face detected here compared to the camera.
+
+
+
+**Sample for voice recognition :** 
+
+This sample is shows us that the vocale recognition works with some enregistred sound and allow the user to test this with our voice and our recorder while we want. The other things you need to know are printed on the console.
+
+The recognition stop when the recorder doesn't listen nothing (after have listenning somethings) or if the time is elapsed. You can change the time when you call the myVoice.recognizeFromMicrophoneWhileTime(10) function.
+
+
+**Sample for voice & video detection :** 
+
+A mix between voice and video sample. We launch every video function with the voice. 
+
+**Sample for face recognition :**
+
+Load a model manually or with a csv file and try to recognize face from video stream with this model.If the face is recognized the sample will display the name of the person next to her face. Otherwise it will ask to the user if he want to save his face to the model with his name.
+
+
+**Sample for all the function of the library :**
+
+A mix between the three classes. Is the same that the Sample for voice & video but with a vocal command for begin face recognition.
+
+**Sample for create custom face database :**
+
+I recommended you to launch this sample before any other sample using face recognition. It will allow you to use your own database and use the good size for the recognition. 
+
+
+
+
 
 
 
