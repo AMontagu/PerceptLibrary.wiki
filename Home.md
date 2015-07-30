@@ -22,7 +22,7 @@ And this instruction for pocketSphinx and pocketBase :
 The next and final step is to configure your visual project.
 Open the robotLab project and add your path to opencv and pocketSphinx : 
 
-In C/C++ -> general -> Other include repertories -> 
+In C/C++ -> General -> Other include repertories :  
 
 < pocketsphinx_dir >\include;
 
@@ -31,4 +31,29 @@ In C/C++ -> general -> Other include repertories ->
 < sphinxbase_dir >\include;
 
 < opencv_dir >\build\include;
+
+
+In Link Editors -> General -> Additional library directories : 
+
+< pocketsphinx_dir >\bin\Debug;
+
+< opencv_dir >\build\x86\vc12\lib;
+
+(In debug mode) In Link Editors -> Entry -> additional dependencies : 
+
+opencv_world300d.lib;opencv_ts300d.lib;%(AdditionalDependencies);sphinxbase.lib;pocketsphinx.lib
+
+(In release mode ) In Link Editors -> Entry -> additional dependencies : 
+
+opencv_world300.lib;opencv_ts300.lib;%(AdditionalDependencies);sphinxbase.lib;pocketsphinx.lib
+
+Now uncomment the sample program in main.cpp that you want to launch and build !
+
+
+### Troubleshooting : 
+
+if you have this error : Can't launch the program because it miss *.dll on your computer.
+be sur in In Link Editors -> Entry -> additional dependencies you have all the dependencies and in Debug and Release mode.
+
+--------------------------------------------
 
