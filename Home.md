@@ -56,6 +56,10 @@ opencv_world300.lib;opencv_ts300.lib;%(AdditionalDependencies);sphinxbase.lib;po
 
 Now uncomment the sample program in main.cpp that you want to launch and build !
 
+If you have an error go to [troubleshooting](https://github.com/AMontagu/RobotLabLibrary/wiki/Home#troubleshooting) 
+
+### Linux 
+
 
 ### Troubleshooting : 
 
@@ -82,6 +86,28 @@ It's because you miss a include directory to add in C/C++ -> General -> Other in
 Try to change the ip of your cam device. Try Video myVideo(1); or Video myVideo(-1); instead of Video myVideo(0);
 
 
+-----------------------------------------
+
+**Please tell me (adrienmontagu@gmail.com) if you meet an error or a problem in your installation process.**
+
+
+
+# What do the sample
+
+Above each sample you have an header like this : 
+
+	/*###############################################################################################################################
+	#																																#
+	#												Sample for video detection  													#
+	#																																#
+	#################################################################################################################################*/
+
+This is the name of the sample and I will use this name for describe them.
+
+
+**Sample for video detection :**
+
+This sample will 
 
 
 
