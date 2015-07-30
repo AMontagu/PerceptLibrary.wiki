@@ -6,6 +6,17 @@ Here we are to talk more about the RobotLabLibrary and how to use it. For the mo
 
 The library is constitued to 3 classes : [Video](https://github.com/AMontagu/RobotLabLibrary/wiki/Video), [Recognizer](https://github.com/AMontagu/RobotLabLibrary/wiki/Voice) and [Voice](https://github.com/AMontagu/RobotLabLibrary/wiki/Recognizer)
 
+**For documentation please see the links above.**
+
+# Sommaire : 
+
+* [How To Install it](#how-to-install-it)
+    * [Windows](#windows)
+    * [Linux](#linux)
+* [Troubleshooting](#troubleshooting)
+* [What Do The Sample](#what-do-the-sample)
+
+
 # How to install it
 
 First you need to install on your computer OpenCV and PocketSphinx\PocketBase.   
