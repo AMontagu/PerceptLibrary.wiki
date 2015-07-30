@@ -17,9 +17,13 @@ To do that follow this instructions for openCV :
 
 And this instruction for pocketSphinx and pocketBase : 
 
-* [http://cmusphinx.sourceforge.net/wiki/download](http://cmusphinx.sourceforge.net/wiki/download)
+* [http://cmusphinx.sourceforge.net/wiki/download](http://cmusphinx.sourceforge.net/wiki/download)(You just need to download the source and uncompressed them. For use them after I recommend you to save them near to a root folder)
 
 The next and final step is to configure your visual project.
-Open a visual project and add some properties.
+Open the robotLab project and add your path to opencv and pocketSphinx : 
 
-
+In C/C++ -> general -> Other include repertories -> 
+<pocketsphinx_dir>\include;
+<sphinxbase_dir>\include\win32;
+<sphinxbase_dir>\include;
+<opencv_dir>\build\include
