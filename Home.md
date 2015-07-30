@@ -8,7 +8,7 @@ The library is constitued to 3 classes : [Video](https://github.com/AMontagu/Rob
 
 **For documentation please see the links above.**
 
-# Sommaire : 
+# Sommarie : 
 
 * [How To Install it](#how-to-install-it)
     * [Windows](#windows)
