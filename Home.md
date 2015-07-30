@@ -33,11 +33,18 @@ In C/C++ -> General -> Other include repertories :
 < opencv_dir >\build\include;
 
 
-In Link Editors -> General -> Additional library directories : 
+(In debug mode) In Link Editors -> General -> Additional library directories : 
 
 < pocketsphinx_dir >\bin\Debug;
 
 < opencv_dir >\build\x86\vc12\lib;
+
+(In release mode) In Link Editors -> General -> Additional library directories : 
+
+< pocketsphinx_dir >\bin\Release;
+
+< opencv_dir >\build\x86\vc12\lib;
+
 
 (In debug mode) In Link Editors -> Entry -> additional dependencies : 
 
@@ -52,8 +59,30 @@ Now uncomment the sample program in main.cpp that you want to launch and build !
 
 ### Troubleshooting : 
 
-if you have this error : Can't launch the program because it miss *.dll on your computer.
-be sur in In Link Editors -> Entry -> additional dependencies you have all the dependencies and in Debug and Release mode.
+**If you have this error : Can't launch the program because it miss *.dll on your computer.**
+
+Be sur in In Link Editors -> Entry -> additional dependencies you have all the dependencies and in Debug and Release mode. And be sure that you have add in the PATH variable a path to your bin opencv folder. (You may be need to restart your computer). 
 
 --------------------------------------------
+
+**If you have this error : error LNK1104: can't open the file '*.lib'.**   	
+This is because you don't have add the right path in In Link Editors -> General -> Additional library directories be careful of the two mode Debug and Release for pocketSphinx.
+
+-------------------------------------------
+
+**If you have this error : error C1083: can't open include file : '*.h' : No such file or directory.**
+
+It's because you miss a include directory to add in C/C++ -> General -> Other include repertories please check again with the reportories I said to add and if you are all find in what include folder is the file in question. When you find it add it to the other include repertories with the others.
+
+
+-----------------------------------------
+
+**If no error appears but your camera doesn't return anything.**
+
+Try to change the ip of your cam device. Try Video myVideo(1); or Video myVideo(-1); instead of Video myVideo(0);
+
+
+
+
+
 
