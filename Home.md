@@ -8,7 +8,7 @@ Here we are to talk more about the RobotLabLibrary and how to use it. For the mo
 
 First you need to install on your computer OpenCV and PocketSphinx\PocketBase.   
 
- ### Windows
+### Windows
 To do that follow this instructions for openCV : 
 
 
