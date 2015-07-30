@@ -23,7 +23,7 @@ The next and final step is to configure your visual project.
 Open the robotLab project and add your path to opencv and pocketSphinx : 
 
 
-** In C/C++ -> General -> Other include repertories :  **
+** In C/C++ -> General -> Other include repertories :**
 
 < pocketsphinx_dir >\include;
 
@@ -35,7 +35,7 @@ Open the robotLab project and add your path to opencv and pocketSphinx :
 
 
 
-** (In debug mode) In Link Editors -> General -> Additional library directories : **
+** (In debug mode) In Link Editors -> General -> Additional library directories :**
 
 < pocketsphinx_dir >\bin\Debug;
 
@@ -43,7 +43,7 @@ Open the robotLab project and add your path to opencv and pocketSphinx :
 
 
 
-** (In release mode) In Link Editors -> General -> Additional library directories : **
+** (In release mode) In Link Editors -> General -> Additional library directories :**
 
 < pocketsphinx_dir >\bin\Release;
 
@@ -51,13 +51,13 @@ Open the robotLab project and add your path to opencv and pocketSphinx :
 
 
 
-** (In debug mode) In Link Editors -> Entry -> additional dependencies : **
+** (In debug mode) In Link Editors -> Entry -> additional dependencies :**
 
 opencv_world300d.lib;opencv_ts300d.lib;%(AdditionalDependencies);sphinxbase.lib;pocketsphinx.lib
 
 
 
-** (In release mode ) In Link Editors -> Entry -> additional dependencies : **
+** (In release mode ) In Link Editors -> Entry -> additional dependencies :**
 
 opencv_world300.lib;opencv_ts300.lib;%(AdditionalDependencies);sphinxbase.lib;pocketsphinx.lib
 
