@@ -10,12 +10,16 @@ The library is constitued to 3 classes : [Video](https://github.com/AMontagu/Rob
 
 # Sommarie : 
 
+* [Video Presentation](#video-presentation)
 * [How To Install it](#how-to-install-it)
     * [Windows](#windows)
     * [Linux](#linux)
 * [Troubleshooting](#troubleshooting)
 * [What Do The Sample](#what-do-the-sample)
 
+#Video presentation
+
+See our video at this adress : (coming soon)
 
 # How to install it
 
