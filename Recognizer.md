@@ -44,6 +44,8 @@ _label: Label associated to the name and the face._
 
 _faceName: Name of the person who owns the face._
 
+_fileName: Name given to the registered image._
+
 _folderName: Name of the folder in wich one you want to save your face database._
 
 * **void askForAddImageToCurrentTrainingAndSave(cv::Mat noRecognizedFace);**
@@ -74,7 +76,7 @@ _separator: The special character used like separator of data in the csv._
 
 Take the value of the path of the frame, the label and the name associated to a frame stored in the current training vector and save them in a single line separated with ";".
 
-_fileName: The name of the file in wich one we want to save the data._
+_fileName: The name of the file in wich we want to save the data._
 
 * **void saveImg(std::string folderName, std::string nameOfImage, cv::Mat faceToSave);**
 
