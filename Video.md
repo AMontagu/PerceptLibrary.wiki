@@ -65,6 +65,7 @@ Stop the Eye detection running in the video stream.
 Start the detection of custom object in the video stream. start() function need to be in execution.
 
 _cascade: CascadeClassifier object of the object you want to detect on the frame._
+
 _precision: Specify how much neighbors each rectangle retain should have.If the detection is accurate there will be a lot of neighbors._
 
 * **void stopCustomDetect();**
@@ -82,7 +83,9 @@ _img: Frame in which research faces._
 Analize a face frame and try to find eyes on it. If eyeDetect() find eyes it will store the face into a classe variable that start() function will use for print circle or rectangle around.
 
 _img: Frame in which research eyes. Best used with a face image._
+
 _width: Width position of the img parameter. Used for find the right position in the principal frame captured by the cam._
+
 _height: Height position of the img parameter. Used for find the right position in the principal frame captured by the cam._
 
 * **int smileDetect(cv::Mat& img, int width, int height);**
@@ -90,7 +93,9 @@ _height: Height position of the img parameter. Used for find the right position 
 Analize a face frame and try to find smile on it. If eyeDetect() find a smile it will store the face into a classe variable that start() function will use for print circle or rectangle around.
 
 _img: Frame in which research smile. Best used with a face image._
+
 _width: Width position of the img parameter. Used for find the right position in the principal frame captured by the cam._
+
 _height: Height position of the img parameter. Used for find the right position in the principal frame captured by the cam._
 
 * **int customDetect(cv::Mat& img);**
@@ -104,7 +109,9 @@ _img: Frame in which research the custom object. Best used with a face image._
 Draw a circle or a rectangle at the rectangle variable position with the color variable on the img frame.
 
 _rectangle: Rect object that defines the size and the position of the draw._
+
 _img: Specify on which image we are drawing._
+
 _color: Specify the color of the draw._
 
 * **void addLabel(std::string label, int index);**
@@ -112,6 +119,7 @@ _color: Specify the color of the draw._
 Add text in a vector and the vector index of the face associated to the text. If the vector is not empty sthe start() function will print all the label.
 
 _label: Name of the face recognized._
+
 _index: Vector index of the face recognized._
 
 * **void clearLabel();**
@@ -155,6 +163,7 @@ Print to the console whiche face are smiling or not.
 Return 1 if the face is on the right side of the windows, 2 if it is on the left and 0 if it is on the cente.
 
 _faceToTrack: Position and size of the face you want to track._
+
 _frame: The frame in which there is the face to track._
 
 * **int getTracking();**
