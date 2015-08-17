@@ -86,6 +86,14 @@ Analize a frame and try to find an object like the haarcascade that the user giv
 
 Draw a circle or a rectangle at the rectangle variable position with the color variable on the img frame.
 
+* **void addLabel(std::string label, int index);**
+
+Add text in a vector and the vector index of the face associated to the text. If the vector is not empty sthe start() function will print all the label.
+
+* **void clearLabel();**
+
+Remove all the text in the vector for stopping printing name.
+
 * **int getFaceNumber();**
 
 Return the number of face detected in the current frame.
