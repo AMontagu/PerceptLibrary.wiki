@@ -102,7 +102,7 @@ _height: Height position of the img parameter. Used for find the right position 
 
 Analize a frame and try to find an object like the haarcascade that the user give to compare in startCustomdetect() funtcion. If customDetect() find a face it will store the custom obbject into a classe variable that start() function will use for print circle or rectangle around.
 
-_img: Frame in which research the custom object. Best used with a face image._
+_img: Frame in which research the custom object._
 
 * **void draw(cv::Rect rectangle, cv::Mat &img, cv::Scalar color);**
 
