@@ -20,10 +20,31 @@ The more simple constructor. All the config variable are pre-written. Use my rob
 
 Constructor that allow you to use your own hmm and language model for vocal recoginition.
 
+_hmm: Path to the acoustic model folder._
+
+_lm: Path to the langage model._
+
+_dict: path to the dictionnary._
+
+_samprate: The samprate used by your microphone. If you don't know record some sentence and open the .raw data with audacity to find wich samprate your microphone use._
+
+_nfft: adapting the buffer based on the samprate._
+
 * **Voice(const char* hmm, const char* lm, const char* dict, const char* samprate, const char* nfft, const char* pathToDirForData);**
 
 Constructor that allow you to use your own hmm and language model for vocal recoginition and to store your vocal recording in a specified folder. usefull for check in which samprate your microphone work.
 
+_hmm: Path to the acoustic model folder._
+
+_lm: Path to the langage model._
+
+_dict: path to the dictionnary._
+
+_samprate: The samprate used by your microphone. If you don't know record some sentence and open the .raw data with audacity to find wich samprate your microphone use._
+
+_nfft: adapting the buffer based on the samprate._
+
+_pathToDirForData: Path to a directory where you could save your record for find some error in recorder.
 
 ## Public Methods
 
@@ -35,10 +56,13 @@ The sample function of pocketSphinx renamed. Wait until you talk begin to record
 
 An upgraded function who do the same that recognizeFromMicrophone but with a timeout and only for one command and not in an infinity loop. Return the world recognized.
 
+_timeToWait: Time in seconds for the listening process._
+
 * **const char* recognizeFromFile(char *fname);**
 
 Recognize world in a .wav file. Be careful to recording a file with the good settings, especially the samperate.
 
+_fname: Name of the audio file we want to recognize._ 
 
 
 ## Sample
