@@ -46,13 +46,15 @@ _faceName: Name of the person who owns the face._
 
 _fileName: Name given to the registered image._
 
-_folderName: Name of the folder in wich one you want to save your face database._
+_folderName: Name of the folder in wich you want to save your face database._
 
-* **void askForAddImageToCurrentTrainingAndSave(cv::Mat noRecognizedFace);**
+* **void askForAddImageToCurrentTrainingAndSave(cv::Mat noRecognizedFace, std::string folderName = "face/");**
 
 Usefull function that ask the user if he want to add the frame in parameter to the current training and the database and if the answer is yes it will call addFrameToCurrentTrainingAndSave().
 
 _noRecognizedFace: Image of a face that receive a too hight accuracy in the recognition process and that you want to ask the user if he want to add it in the database and the current training._ 
+
+_folderName: Name of the folder in wich you want to save your face if the user is okay._
 
 * **double recognize(cv::Mat faceToRecognize);**
 
