@@ -75,25 +75,44 @@ Stop the custom object detection running in the video stream.
 
 Analize a frame and try to find a face on it. If facedetect() find a face it will store the face into a classe variable that start() function will use for print circle or rectangle around.
 
-* **int eyeDetect(cv::Mat& img, cv::Mat& principalFrame, int width, int height);**
+_img: Frame in which research faces._
+
+* **int eyeDetect(cv::Mat& img, int width, int height);**
 
 Analize a face frame and try to find eyes on it. If eyeDetect() find eyes it will store the face into a classe variable that start() function will use for print circle or rectangle around.
 
-* **int smileDetect(cv::Mat& img, cv::Mat& principalFrame, int width, int height);**
+_img: Frame in which research eyes. Best used with a face image.
+width: Width position of the img parameter. Used for find the right position in the principal frame captured by the cam.
+height: Height position of the img parameter. Used for find the right position in the principal frame captured by the cam._
+
+* **int smileDetect(cv::Mat& img, int width, int height);**
 
 Analize a face frame and try to find smile on it. If eyeDetect() find a smile it will store the face into a classe variable that start() function will use for print circle or rectangle around.
+
+_img: Frame in which research smile. Best used with a face image.
+width: Width position of the img parameter. Used for find the right position in the principal frame captured by the cam.
+height: Height position of the img parameter. Used for find the right position in the principal frame captured by the cam._
 
 * **int customDetect(cv::Mat& img);**
 
 Analize a frame and try to find an object like the haarcascade that the user give to compare in startCustomdetect() funtcion. If customDetect() find a face it will store the custom obbject into a classe variable that start() function will use for print circle or rectangle around.
 
+_img: Frame in which research the custom object. Best used with a face image._
+
 * **void draw(cv::Rect rectangle, cv::Mat &img, cv::Scalar color);**
 
 Draw a circle or a rectangle at the rectangle variable position with the color variable on the img frame.
 
+_rectangle: Rect object that defines the size and the position of the draw.
+img: Specify on which image we are drawing.
+color: Specify the color of the draw._
+
 * **void addLabel(std::string label, int index);**
 
 Add text in a vector and the vector index of the face associated to the text. If the vector is not empty sthe start() function will print all the label.
+
+_label: Name of the face recognized.
+index: Vector index of the face recognized._
 
 * **void clearLabel();**
 
@@ -135,6 +154,9 @@ Print to the console whiche face are smiling or not.
 
 Return 1 if the face is on the right side of the windows, 2 if it is on the left and 0 if it is on the cente.
 
+_faceToTrack: Position and size of the face you want to track.
+frame: The frame in which there is the face to track._
+
 * **int getTracking();**
 
 Get the value returned by faceTracking.
@@ -142,6 +164,8 @@ Get the value returned by faceTracking.
 * **void setImgToPrint(cv::Mat img);**
 
 Set an image in _imgToPrint variable for display her in the video threads. Allow the user to see which face is detected to know if the recognition is good and if he need to add the image to the database.
+
+_img: Give the image to display in a other openCv windows._
 
 * **cv::Mat getImgToPrint();**
 
