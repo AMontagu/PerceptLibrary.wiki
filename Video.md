@@ -21,6 +21,8 @@ Initialize a new instance of Video with any camera found.
 
 Initialize a new instance of Video with the number of the device what we would use.
 
+_numberCam: Id of the Id of the camera you want to use_
+
 ## Public Methods
 * **int start();**
 
@@ -110,6 +112,14 @@ Return the number of eyes detected in the current frame.
 
 Return the number of custom object detected in the current frame.
 
+* **bool getDetectFaceOn();**
+
+Return true if the face detection process is running.
+
+* **std::vector<cv::Mat> getLastFacesDetected();**
+
+Return all the image of the faces detected on the last camera frame before the call of the function.
+
 * **std::vector<bool> getVectorSmiling();**
 
 Return a booleen vector. The size of a vector is the number of detected face and the value is true is the face is smiling and false otherwise.
@@ -121,6 +131,7 @@ Print to the console whiche face are smiling or not.
 * **int faceTracking(cv::Rect faceToTrack, cv::Mat& frame);**
 
 Return 1 if the face is on the right side of the windows, 2 if it is on the left and 0 if it is on the cente.
+
 * **int getTracking();**
 
 Get the value returned by faceTracking.
@@ -131,7 +142,7 @@ Set an image in _imgToPrint variable for display her in the video threads. Allow
 
 * **cv::Mat getImgToPrint();**
 
-Get the image display in parallele of the video stream.
+Get the image displayed in parallele of the video stream.
 
 
 ## Sample
