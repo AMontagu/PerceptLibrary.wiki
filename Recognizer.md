@@ -18,23 +18,45 @@ The faceRecognizer class inside the project is copied on face module in opencv_c
 
 Initialize a new instance of Recognizer class. Set the heigh and the width that the image in the current trainning will use. 92 and 112 are the value used by the ATDatabase.
 
+_width: Width of the image used in the training espace._
+
+_height: Height of the image used in the current training._
+
 ## Public Methods
 
 * **void addFrameToCurrentTraining(cv::Mat frame, int label, std::string faceName);**
 
 This function is the first step for recognition. It will add the frame passed in parameter to the current training space for adding it for the next model training and the next recognition.
 
+_frame: Frame that contain a face that you want to add to the current training._
+
+_label: Label associated to the name and the face._
+
+_faceName: Name of the person who owns the face._
+
 * **void addFrameToCurrentTrainingAndSave(cv::Mat frame, int label, std::string faceName, std::string fileName, std::string folderName = "face/");**
 
 This function is the first step for recognition and for building a important database of face. It will add the frame passed in parameter to the current training space for adding it for the next model training and the next recognition and it will save the frame like an image in the specified folder with the specified name in the parameters.
+
+_frame: Frame that contain a face that you want to add to the current training._
+
+_label: Label associated to the name and the face._
+
+_faceName: Name of the person who owns the face._
+
+_folderName: Name of the folder in wich one you want to save your face database._
 
 * **void askForAddImageToCurrentTrainingAndSave(cv::Mat noRecognizedFace);**
 
 Usefull function that ask the user if he want to add the frame in parameter to the current training and the database and if the answer is yes it will call addFrameToCurrentTrainingAndSave().
 
+_noRecognizedFace: Image of a face that receive a too hight accuracy in the recognition process and that you want to ask the user if he want to add it in the database and the current training._ 
+
 * **double recognize(cv::Mat faceToRecognize);**
 
 Main function of the class. Recognize() will print the name and the label of the person who looks the most like the picture passed in parameter. The function return the confidence of the recognize process. If he is high you can call askForAddImageToCurrentTrainingAndSave() for add a new people to the database.
+
+_faceToRecognize: Frame that contains a detected face we want to try to recognize._
 
 * **void train();**
 
@@ -44,17 +66,31 @@ Train the current model. That is used for transform image in data associate to a
 
 Load the data into a CSV into the vector of the current training space. Image are stocked like path. When we read the CSV file we will read line by line the data. Anf for each line take all the character until ";". For the first string it's a path so we load the image at this path and add it to the current vector for training. We do the same for the second (label) and the third (name) but directly.
 
+_fileName: The name of the file we want to read._
+
+_separator: The special character used like separator of data in the csv._
+
 * **void saveCsv(std::string fileName = "customFaceCsv.txt");**
 
 Take the value of the path of the frame, the label and the name associated to a frame stored in the current training vector and save them in a single line separated with ";".
 
-* **void saveImg(std::string folderName, std::string nameOfFile, cv::Mat faceToSave);**
+_fileName: The name of the file in wich one we want to save the data._
+
+* **void saveImg(std::string folderName, std::string nameOfImage, cv::Mat faceToSave);**
 
 Save a frame passed in parameter to the specified folder in the IMG_DIR defined in Constantes.h with the name passed in parameter. If the folder doesn't exist it will be created. 
+
+_folderName: Name of the folder in wich we want to save the image._
+
+_nameOfImage: Name given to the registered image._
+
+_faceToSave: Image to save._
 
 * **cv::Mat processFrame(cv::Mat frameToProcess);**
 
 Rezize and change the color of a frame if needed for use regularized variables for the comparaison of two images.
+
+_frameToProcess: The original image that we want to regularize._
 
 * **bool isTrained();**
 
@@ -105,10 +141,15 @@ Return the model used in faceRecognizer class. Usefull if you need to call direc
 
 Return true if an image exist to the specifed path into IMG_DIR (Constantes.h) false otherwise.
 
+_name: Name of the image we want to check the existence._
+
+_folderName: The name of the folder that contains the image._
+
 * **void createDirectory(std::string folderName);**
 
 Create a directory in IMG_DIR (Constantes.h) for create a new database. Function used in windows and linux.
 
+_folderName: The name of the folder we want to create._
 
 ## Sample
 
@@ -319,4 +360,3 @@ If you want to do that take a picture with your camera call the function cv::Mat
 You just need to change the value given in the Recognizer initialisation with your new values:
     
     Recognizer myRecognizer(image.cols, image.rows);
-
