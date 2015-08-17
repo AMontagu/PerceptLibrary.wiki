@@ -21,7 +21,7 @@ Initialize a new instance of Video with any camera found.
 
 Initialize a new instance of Video with the number of the device what we would use.
 
-_numberCam: Id of the Id of the camera you want to use_
+_numberCam: Id of the camera you want to use._
 
 ## Public Methods
 * **int start();**
@@ -63,6 +63,9 @@ Stop the Eye detection running in the video stream.
 * **void startCustomDetect(cv::CascadeClassifier& cascade, int precision);**
 
 Start the detection of custom object in the video stream. start() function need to be in execution.
+
+_cascade: CascadeClassifier object of the object you want to detect on the frame.
+precision: Specify how much neighbors each rectangle retain should have.If the detection is accurate there will be a lot of neighbors._
 
 * **void stopCustomDetect();**
 
