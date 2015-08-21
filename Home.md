@@ -23,9 +23,10 @@ See our video at this adress : (coming soon)
 
 # How to install it
 
-First you need to install on your computer OpenCV and PocketSphinx\PocketBase.   
 
 ### Windows
+
+First you need to install on your computer OpenCV 3 and PocketSphinx\PocketBase  5-prealpha.   
 To do that follow this instructions for openCV : 
 
 
@@ -34,58 +35,38 @@ To do that follow this instructions for openCV :
 
 And this instruction for pocketSphinx and pocketBase : 
 
-* [http://cmusphinx.sourceforge.net/wiki/download](http://cmusphinx.sourceforge.net/wiki/download)(You just need to download the source and uncompressed them. For use them after I recommend you to save them near to a root folder)
-
-The next and final step is to configure your visual project.
-Open the robotLab project and add your path to opencv and pocketSphinx : 
+* [http://cmusphinx.sourceforge.net/wiki/download](http://cmusphinx.sourceforge.net/wiki/download)(For use them after I recommend you to save them near to a root folder)
 
 
-**In C/C++ -> General -> Other include repertories :**
+Now you are ready to use the RobotLabLibrary. Clone the master github repository launch CMake-gui ([http://www.cmake.org/download/](http://www.cmake.org/download/)). The source code path are the RobotLabLibrary folder and the building path is RobotLabLibrary/build.
 
-< pocketsphinx_dir >\include;
+Press configure choose your compiler check for error then press generate. You just have to go withe your file explorer to the RobotLabLibrary/build folder and launch the project created. Build it and enjoy the sample.
 
-< sphinxbase_dir >\include\win32;
+**In Windows you need to copy the sphinxbase.dll and pocketSphinx.dll next to your .exe file for using it. You can find the dll in RobotLabLibrary/3rdParty/pocketsphinx/bin with the appropriate configuration.
 
-< sphinxbase_dir >\include;
-
-< opencv_dir >\build\include;
-
-
-
-**(In debug mode) In Link Editors -> General -> Additional library directories :**
-
-< pocketsphinx_dir >\bin\Debug;
-
-< opencv_dir >\build\x86\vc12\lib;
-
-
-
-**(In release mode) In Link Editors -> General -> Additional library directories :**
-
-< pocketsphinx_dir >\bin\Release;
-
-< opencv_dir >\build\x86\vc12\lib;
-
-
-
-**(In debug mode) In Link Editors -> Entry -> additional dependencies :**
-
-opencv_world300d.lib;opencv_ts300d.lib;%(AdditionalDependencies);sphinxbase.lib;pocketsphinx.lib
-
-
-
-**(In release mode ) In Link Editors -> Entry -> additional dependencies :**
-
-opencv_world300.lib;opencv_ts300.lib;%(AdditionalDependencies);sphinxbase.lib;pocketsphinx.lib
-
-
-
-Now uncomment the sample program in main.cpp that you want to launch and build !
+The video of the installation come soon.
 
 If you have an error go to [troubleshooting](https://github.com/AMontagu/RobotLabLibrary/wiki/Home#troubleshooting) 
 
 ### Linux 
 
+You need to install Opencv 3  and sphinxbase/pocketsphinx 5prealpha.
+
+For opencv 3 : 
+*[http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/linux_install/linux_install.html](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/linux_install/linux_install.html)
+*[http://rodrigoberriel.com/2014/10/installing-opencv-3-0-0-on-ubuntu-14-04/](http://rodrigoberriel.com/2014/10/installing-opencv-3-0-0-on-ubuntu-14-04/)
+
+For sphinxbase/pocketsphinx : 
+*[http://cmusphinx.sourceforge.net/wiki/tutorialpocketsphinx](http://cmusphinx.sourceforge.net/wiki/tutorialpocketsphinx)
+
+Now you can clone the RobotLabLibrary git repository and run the cmake command : 
+    cmake .
+
+After run make command : 
+    make
+
+Go to build directory (cd build) and launch the sample of your choice : 
+    ./globalSample
 
 ### Troubleshooting
 
@@ -164,9 +145,6 @@ A mix between the three classes. Is the same that the Sample for voice & video b
 **Sample for create custom face database :**
 
 I recommended you to launch this sample before any other sample using face recognition. It will allow you to use your own database and use the good size for the recognition. 
-
-
-
 
 
 
