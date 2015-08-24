@@ -19,7 +19,7 @@ The library is constitued to 3 classes : [Video](https://github.com/AMontagu/Rob
 
 #Video presentation
 
-See our video at this adress : [https://youtu.be/AGJN6PUbTCw](https://youtu.be/AGJN6PUbTCw)
+See our video at this adress : [http://youtu.be/6xhNB7MlQnM](http://youtu.be/6xhNB7MlQnM)
 
 # How to install it
 
@@ -145,7 +145,6 @@ A mix between the three classes. Is the same that the Sample for voice & video b
 **Sample for create custom face database :**
 
 I recommended you to launch this sample before any other sample using face recognition. It will allow you to use your own database and use the good size for the recognition. 
-
 
 
 
