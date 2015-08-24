@@ -64,6 +64,12 @@ Recognize world in a .wav file. Be careful to recording a file with the good set
 
 _fname: Name of the audio file we want to recognize._ 
 
+* **std::string processOnRecognition(std::string dataToProcess);**
+
+Take all the word recognized and look for the world robotlab and the following command. If the command it's not possible it see it and return invalide or a commande that do nothing.
+
+_dataToProcess: All the word recognized that need to be traited._
+
 
 ## Sample
 
