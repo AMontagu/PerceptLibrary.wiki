@@ -19,7 +19,7 @@ The library is constitued to 3 classes : [Video](https://github.com/AMontagu/Rob
 
 #Video presentation
 
-See our video at this adress : (coming soon)
+See our video at this adress : [https://youtu.be/AGJN6PUbTCw](https://youtu.be/AGJN6PUbTCw)
 
 # How to install it
 
