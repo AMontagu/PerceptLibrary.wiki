@@ -187,11 +187,11 @@ _folderName: The name of the folder we want to create._
 
 		// ---------------------------------- first option load a model manually with files -----------------------------------
 
-		//cv::Mat person1 = cv::imread("C:/dev/git/RobotLabLibrary/data/dataForRec/face/person1.jpeg", 0);
-		//cv::Mat person2 = cv::imread("C:/dev/git/RobotLabLibrary/data/dataForRec/face/person2.jpeg", 0);
-		//cv::Mat person3 = cv::imread("C:/dev/git/RobotLabLibrary/data/dataForRec/face/person3.jpeg", 0);
-		//cv::Mat person4 = cv::imread("C:/dev/git/RobotLabLibrary/data/dataForRec/face/person4.jpeg", 0);
-		//cv::Mat person5 = cv::imread("C:/dev/git/RobotLabLibrary/data/dataForRec/face/person5.jpeg", 0);
+		//cv::Mat person1 = cv::imread("C:/dev/git/PerceptLibrary/data/dataForRec/face/person1.jpeg", 0);
+		//cv::Mat person2 = cv::imread("C:/dev/git/PerceptLibrary/data/dataForRec/face/person2.jpeg", 0);
+		//cv::Mat person3 = cv::imread("C:/dev/git/PerceptLibrary/data/dataForRec/face/person3.jpeg", 0);
+		//cv::Mat person4 = cv::imread("C:/dev/git/PerceptLibrary/data/dataForRec/face/person4.jpeg", 0);
+		//cv::Mat person5 = cv::imread("C:/dev/git/PerceptLibrary/data/dataForRec/face/person5.jpeg", 0);
 
 		//myRecognizer.addFrameToCurrentTraining(person1,1,"person1");
 		//myRecognizer.addFrameToCurrentTraining(person2, 2, "person2");
@@ -298,11 +298,11 @@ You need to create your own database of face that you want to recognize. For tha
 
 		// ---------------------------------- first option load a model manually with files -----------------------------------
 
-		//cv::Mat person1 = cv::imread("C:/dev/git/RobotLabLibrary/data/dataForRec/face/person1.jpeg", 0);
-		//cv::Mat person2 = cv::imread("C:/dev/git/RobotLabLibrary/data/dataForRec/face/person2.jpeg", 0);
-		//cv::Mat person3 = cv::imread("C:/dev/git/RobotLabLibrary/data/dataForRec/face/person3.jpeg", 0);
-		//cv::Mat person4 = cv::imread("C:/dev/git/RobotLabLibrary/data/dataForRec/face/person4.jpeg", 0);
-		//cv::Mat person5 = cv::imread("C:/dev/git/RobotLabLibrary/data/dataForRec/face/person5.jpeg", 0);
+		//cv::Mat person1 = cv::imread("C:/dev/git/PerceptLibrary/data/dataForRec/face/person1.jpeg", 0);
+		//cv::Mat person2 = cv::imread("C:/dev/git/PerceptLibrary/data/dataForRec/face/person2.jpeg", 0);
+		//cv::Mat person3 = cv::imread("C:/dev/git/PerceptLibrary/data/dataForRec/face/person3.jpeg", 0);
+		//cv::Mat person4 = cv::imread("C:/dev/git/PerceptLibrary/data/dataForRec/face/person4.jpeg", 0);
+		//cv::Mat person5 = cv::imread("C:/dev/git/PerceptLibrary/data/dataForRec/face/person5.jpeg", 0);
 
 		//myRecognizer.addFrameToCurrentTrainingAndSave(person1,1,"person1", "person1", "customDatabase");
 		//myRecognizer.addFrameToCurrentTrainingAndSave(person2, 2, "person2", "person1", "customDatabase");
